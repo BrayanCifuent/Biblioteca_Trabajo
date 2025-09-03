@@ -1,0 +1,87 @@
+[
+  {
+    "model": "api.comuna",
+    "pk": 1,
+    "fields": {
+      "codigo": "09101",
+      "nombre": "Temuco"
+    }
+  },
+  {
+    "model": "api.comuna",
+    "pk": 2,
+    "fields": {
+      "codigo": "13101",
+      "nombre": "Santiago"
+    }
+  },
+  {
+    "model": "api.nacionalidad",
+    "pk": 1,
+    "fields": {
+      "pais": "Chile",
+      "nacionalidad": "chilena"
+    }
+  },
+  {
+    "model": "api.direccion",
+    "pk": 1,
+    "fields": {
+      "comuna": 1,
+      "calle": "Av. Siempreviva",
+      "numero": "742",
+      "departamento": ""
+    }
+  },
+  {
+    "model": "api.direccion",
+    "pk": 2,
+    "fields": {
+      "comuna": 2,
+      "calle": "Moneda",
+      "numero": "1234",
+      "departamento": ""
+    }
+  },
+  {
+    "model": "api.biblioteca",
+    "pk": 1,
+    "fields": {
+      "nombre": "Biblioteca Central",
+      "direccion": 1
+    }
+  },
+  {
+    "model": "api.autor",
+    "pk": 1,
+    "fields": {
+      "nombre": "Gabriel Garc\u00eda M\u00e1rquez",
+      "nacionalidad": 1,
+      "bio": ""
+    }
+  },
+  {
+    "model": "api.libro",
+    "pk": 1,
+    "fields": {
+      "titulo": "Cien a\u00f1os de soledad",
+      "autor": 1,
+      "paginas": 496,
+      "copias": 3,
+      "biblioteca": 1,
+      "habilitado": true
+    }
+  },
+  {
+    "model": "api.lector",
+    "pk": 1,
+    "fields": {
+      "rut": 12345678,
+      "digito_verificador": "9",
+      "nombre": "Brayan",
+      "direccion": 1,
+      "biblioteca": 1,
+      "habilitado": true
+    }
+  }
+]
